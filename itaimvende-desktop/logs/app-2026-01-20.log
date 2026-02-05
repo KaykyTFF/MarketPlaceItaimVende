@@ -1,0 +1,117 @@
+[2026-01-20 12:29:38] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 12:29:38] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 12:29:38] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 12:35:20] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 12:35:20] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 12:35:20] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 12:41:16] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 12:41:16] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 12:41:16] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 12:50:29] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 12:50:29] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 12:50:29] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 12:56:29] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 12:56:29] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 12:56:29] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 13:00:51] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 13:00:51] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 13:00:51] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 13:02:56] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 13:02:56] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 13:02:56] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:05:52] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:05:52] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:05:52] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:24:20] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:24:20] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:24:20] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:33:55] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:33:55] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:33:55] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:47:37] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:47:37] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:47:37] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:49:13] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:49:13] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:49:13] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 14:52:53] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 14:52:53] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 14:52:53] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 15:19:35] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 15:19:35] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 15:19:35] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 15:30:18] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 15:30:18] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 15:30:18] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 15:30:19] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 15:30:19] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 15:30:19] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 15:34:44] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 15:34:44] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 15:34:44] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 15:58:49] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 15:58:49] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 15:58:49] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:02:19] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:02:19] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:02:19] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:07:24] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:07:24] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:07:24] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:11:02] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:11:02] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:11:02] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:15:29] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:15:29] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:15:29] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:20:18] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:20:18] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:20:18] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:27:15] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:27:15] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:27:15] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:27:50] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:27:50] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:27:50] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:30:10] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:30:10] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:30:10] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:37:23] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:37:23] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:37:23] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 16:42:36] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 16:42:36] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 16:42:36] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:06:20] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:06:20] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:06:20] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:09:48] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:09:48] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:09:48] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:14:14] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:14:14] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:14:14] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:17:35] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:17:35] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:17:35] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:20:56] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:20:56] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:20:56] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:23:37] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:23:37] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:23:37] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:28:49] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:28:49] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:28:49] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:30:27] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:30:27] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:30:27] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:35:33] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:35:33] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:35:33] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:38:06] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:38:06] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:38:06] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso
+[2026-01-20 17:41:53] ℹ️ INFO - org.example.util.LogUtils.info: Aplicação iniciada
+[2026-01-20 17:41:53] 🔍 FINE - org.example.util.LogUtils.debug: Teste de debug
+[2026-01-20 17:41:53] ⚠️ WARNING - org.example.util.LogUtils.warn: Teste de aviso

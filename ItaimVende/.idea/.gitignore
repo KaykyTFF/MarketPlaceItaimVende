@@ -1,0 +1,38 @@
+# IntelliJ / IDE
+.idea/
+*.iml
+/shelf/
+/workspace.xml
+/httpRequests/
+
+# Build
+target/
+dist/
+build/
+
+# Node (se existir)
+node_modules/
+
+# Banco de dados local
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos pessoais (NUNCA subir)
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.rar
+*.exe
+*.mp3
+*.mp4
+*.jpg
+*.png
+*.webp
